@@ -1,0 +1,3 @@
+[submodule "libs/cgif"]
+	path = libs/cgif
+	url = https://github.com/dloebl/cgif.git
